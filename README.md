@@ -1,8 +1,5 @@
 # SYNAPSE — The Intelligent, Connected Retail Network
 
-**Team:** pip install win!  
-**Hackathon:** Aiven — Build the Online Store
-
 SYNAPSE connects a multi-store physical electronics retail chain into one intelligent online shopping and fulfilment network across four core pillars:
 1. **Intelligent Discovery** — Typo-tolerant and natural-language search across Laptops, Monitors, Keyboards, Mice, and Headphones.
 2. **Stock Whisperer** — Operational inventory intelligence distinguishing system-recorded stock, physically verified counts, active reservations, and sellable stock with time-based freshness signals.
