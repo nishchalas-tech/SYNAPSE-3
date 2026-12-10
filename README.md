@@ -38,6 +38,6 @@ See `docs/DEMO_CREDENTIALS.md` for all three role-based demo accounts (`CUSTOMER
 
 Service contracts in `src/services/aivenInterfaces.ts` prepare the frontend for integration with:
 - **Python FastAPI REST API**
-- **Aiven PostgreSQL** (stores, products, inventory, carts, orders, reservations, pick tasks, verifications, demand signals, transfer decisions, outbox events)
-- **Aiven Apache Kafka** (`ORDER_PLACED`, `INVENTORY_CHANGED`, `PICK_ACCEPTED`, `PICK_REJECTED`, `DEMAND_SIGNAL_RECORDED`, `TRANSFER_APPROVED`)
-- **Aiven OpenSearch** (typo-tolerant full-text search, category/price facets, relevance ranking)
+- **PostgreSQL** (stores, products, inventory, carts, orders, reservations, pick tasks, verifications, demand signals, transfer decisions, outbox events)
+- **Kafka** (`ORDER_PLACED`, `INVENTORY_CHANGED`, `PICK_ACCEPTED`, `PICK_REJECTED`, `DEMAND_SIGNAL_RECORDED`, `TRANSFER_APPROVED`)
+- **OpenSearch** (typo-tolerant full-text search, category/price facets, relevance ranking)
